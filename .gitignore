@@ -1,0 +1,49 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# =========================
+# Pytest
+# =========================
+.pytest_cache/
+.cache/
+
+# =========================
+# Playwright
+# =========================
+# Browsers descargados por playwright (si llegaran a estar dentro del proyecto)
+.playwright/
+playwright-report/
+test-results/
+
+# =========================
+# Reports / Evidence (generados)
+# =========================
+# reports/
+# Imagenes/
+# *.log
+
+# (Opcional) si querés conservar SOLO la estructura de carpetas
+# podés crear reports/.gitkeep e Imagenes/.gitkeep y luego ignorar todo menos eso:
+# !reports/.gitkeep
+# !Imagenes/.gitkeep
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
